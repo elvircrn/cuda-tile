@@ -10,7 +10,9 @@ from lit.llvm import llvm_config
 # name: The name of this test suite
 config.name = "CUDA_TILE"
 
-config.test_format = lit.formats.ShTest(not llvm_config.use_lit_shell)
+llvm_config.use_lit_shell = True
+config.test_format = lit.formats.ShTest(False)
+# config.test_format = lit.formats.ShTest(not llvm_config.use_lit_shell)
 
 # suffixes: A list of file extensions to treat as test files.
 config.suffixes = [".mlir", ".c"]

@@ -8,3 +8,5 @@ build*/
 compile_commands.json
 doxygen
 media/
+CMakeFiles/
+llvm-project-subbuild/
